@@ -1,0 +1,23 @@
+# Dynamically generated build outputs & caches
+build/
+compile_commands.json
+.cache/
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.lib
+*.exp
+*.log
+*.tmp
+
+# Analysis & IDE generated files
+.analysis/
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Embedded git dependency
+deps/GPG/deps/ImGUI/
